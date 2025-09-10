@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HealthTrack Dashboard</title>
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <!--
+  Project: HealthTrack – Patient Wellness Dashboard
+  Author: Rajanala
+  Features: Semantic HTML, responsive CSS Grid, pastel medical theme, accessibility-focused.
+-->
+
+</head>
+<body>
+  <div class="dashboard">
+    
+    <nav class="sidebar">
+      <h2>HealthTrack</h2>
+      <ul>
+        <li><i class="fas fa-home"></i> Overview</li>
+        <li><i class="fas fa-calendar-check"></i> Appointments</li>
+        <li><i class="fas fa-pills"></i> Prescriptions</li>
+        <li><i class="fas fa-file-medical-alt"></i> Reports</li>
+        <li><i class="fas fa-cog"></i> Settings</li>
+      </ul>
+    </nav>
+
+    <!-- Header Section -->
+    <header class="header">
+      <div class="profile-info">
+        <img src="https://i.pinimg.com/1200x/70/e3/7e/70e37e039ac35b9870b8d0cf84a1801c.jpg" alt="Patient Profile" />
+        <span>Dorapalli Ravi Kiran</span>
+      </div>
+      <div class="notification">
+        <i class="fas fa-bell"></i>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+      <!-- Health Summary Cards -->
+      <section class="health-cards">
+        <article class="card heart">
+          <i class="fas fa-heartbeat"></i>
+          <h3>Heart Rate</h3>
+          <p>72 bpm</p>
+        </article>
+        <article class="card pressure">
+          <i class="fas fa-tachometer-alt"></i>
+          <h3>Blood Pressure</h3>
+          <p>120/80</p>
+        </article>
+        <article class="card oxygen">
+          <i class="fas fa-lungs"></i>
+          <h3>Oxygen Level</h3>
+          <p>98%</p>
+        </article>
+        <article class="card bmi">
+          <i class="fas fa-weight"></i>
+          <h3>BMI</h3>
+          <p>22.5</p>
+        </article>
+      </section>
+
+      <!-- Appointments Table -->
+      <section class="appointments">
+        <h2>Appointments</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Time</th>
+              <th>Doctor</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>10 Sep</td>
+              <td>10:00 AM</td>
+              <td>Dr. Guna</td>
+              <td>Upcoming</td>
+            </tr>
+            <tr>
+              <td>05 Sep</td>
+              <td>2:00 PM</td>
+              <td>Dr. Leela</td>
+              <td>Completed</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Prescription List -->
+      <section class="prescriptions">
+        <h2>Prescriptions</h2>
+        <ul>
+          <li><strong>Paracetamol</strong> – 500mg, Dr. Guna, 5 days</li>
+          <li><strong>Billar</strong> – 250mg, Dr. Leela, 7 days</li>
+        </ul>
+      </section>
+
+      <!-- Patient Profile -->
+      <section class="profile">
+        <h2>Patient Profile</h2>
+        <p><strong>Name:</strong> Dorapalli Ravi kiran</p>
+        <p><strong>Age:</strong> 25</p>
+        <p><strong>Gender:</strong> Male</p>
+        <p><strong>Email:</strong> ravikiran78@gmail.com</p>
+        <p><strong>Phone:</strong> +91-9876543260</p>
+        <p><strong>Doctor Assigned:</strong> Dr. Guna</p>
+      </section>
+
+    </main>
+  </div>
+    
+  <footer class="footer">
+    <p>&copy; 2025 Rajanala Hospitals. All rights reserved.</p>
+  </footer>
+
+
+</body>
+</html>
